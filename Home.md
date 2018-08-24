@@ -17,4 +17,8 @@ put keywords into quotation marks (e.g.: "PC")
 put keywords without quotation marks (e.g.: Online SQL books)
 ### YouTrack TestCases
 put Oids of Test Cases separed by comma with enabled "Test Cases from YouTrack" option (e.g.: oidC860801, oidC930046)
-
+## Manipulation with found Test Case
+### Click
+click on each cell on found Test Case makes copy of this value into Clipboard
+### Double Click
+double click on ID cell opens browser with this Test Case
