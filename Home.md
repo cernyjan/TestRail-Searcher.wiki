@@ -1,4 +1,4 @@
-# Install
+# Install (obsolete) - since v1.0.7.0 as Portable distribution
 1. Download .zip file from [releases](https://github.com/cernyjan/TestRail-Searcher/releases)
 2. Extract all
 3. Run setup.exe
