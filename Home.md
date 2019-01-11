@@ -1,11 +1,9 @@
-# Install (obsolete) - since v1.0.7.0 as Portable distribution
+# Download
 1. Download .zip file from [releases](https://github.com/cernyjan/TestRail-Searcher/releases)
 2. Extract all
-3. Run setup.exe
-4. Allow PC risk (due to unpublished certification)
 
 # Run and using
-* Run tool by shortcut
+* Run tool by .exe (TestRail-Searcher.exe)
 * Fill server and credentials (password is not stored)
 * Select project
 * Select Suites
